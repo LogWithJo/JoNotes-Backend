@@ -31,19 +31,19 @@
   },
   "prisma/migrations/20260907184656_init/migration.sql": {
     "mtime": 1788806816.0499463,
-    "seen": 1793384504.8608773,
+    "seen": 1794813956.8289497,
     "ast_hash": "",
     "semantic_hash": ""
   },
   "prisma/migrations/20260908075540_add_oauth_accounts/migration.sql": {
     "mtime": 1788854140.7838004,
-    "seen": 1793384504.8608782,
+    "seen": 1794813956.8289542,
     "ast_hash": "",
     "semantic_hash": ""
   },
   "prisma/migrations/20261030200800_add_refresh_tokens/migration.sql": {
     "mtime": 1793383601.0972655,
-    "seen": 1793391807.6062071,
+    "seen": 1794813956.8289568,
     "ast_hash": "",
     "semantic_hash": ""
   },
@@ -138,9 +138,9 @@
     "semantic_hash": ""
   },
   "API_ENDPOINTS.md": {
-    "mtime": 1794428203.3570712,
-    "seen": 1794810518.7932491,
-    "ast_hash": "e6e30a26aca2f92d2732754cfae52c74",
+    "mtime": 1794813581.491748,
+    "seen": 1794813956.8297331,
+    "ast_hash": "1db5855aa68b4c89579157a5f5c1a08c",
     "semantic_hash": ""
   },
   "src/server.test.ts": {
@@ -189,6 +189,36 @@
     "mtime": 1794811100.615218,
     "seen": 1794811318.4342976,
     "ast_hash": "f605bcbda80be18e566b858ff8aa8563",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1794813581.4817479,
+    "seen": 1794813956.8297365,
+    "ast_hash": "6bdfc8ff0752493c617bf236d193ad36",
+    "semantic_hash": ""
+  },
+  "notes/readme/create-readme.prompt.md": {
+    "mtime": 1794813218.7139633,
+    "seen": 1794813956.8297393,
+    "ast_hash": "ea2f5c1dce28ce5a41d7a2ba53fc92b8",
+    "semantic_hash": ""
+  },
+  "notes/readme/readme.template.md": {
+    "mtime": 1794813184.3826847,
+    "seen": 1794813956.8297412,
+    "ast_hash": "d046f1c5bc3b37cc8f6a13c13f9f776d",
+    "semantic_hash": ""
+  },
+  "notes/readme/update-readme.prompt.md": {
+    "mtime": 1794813236.542572,
+    "seen": 1794813956.8297434,
+    "ast_hash": "b3a3b7c764df8e3071e0dbff206fb170",
+    "semantic_hash": ""
+  },
+  "APP_DATA_SPEC.md": {
+    "mtime": 1796163785.9121323,
+    "seen": 1796163790.7832444,
+    "ast_hash": "19ddb4db041a0ce21699a3e909f24f0a",
     "semantic_hash": ""
   },
   "package-lock.json": {
