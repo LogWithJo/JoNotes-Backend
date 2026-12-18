@@ -37,7 +37,7 @@ export async function createNote(req: AuthRequest, res: Response) {
 }
 
 export async function getNotes(req: AuthRequest, res: Response) {
-	const { category, search, sort, id, page, limit } = req.query;
+	const { category, search, id, page, limit } = req.query;
 	const userId = req.userId;
 
 	if (userId === undefined) {
@@ -75,10 +75,11 @@ export async function getNotes(req: AuthRequest, res: Response) {
 		];
 	}
 
-	let orderBy: any = { createdAt: "desc" };
-	if (sort === "oldest") orderBy = { createdAt: "asc" };
-	if (sort === "az") orderBy = { title: "asc" };
-	if (sort === "za") orderBy = { title: "desc" };
+	const orderBy = [
+		{ isPin: "desc" as const },
+		{ createdAt: "desc" as const },
+		{ id: "desc" as const },
+	];
 
 	let pagination;
 	try {
@@ -94,7 +95,7 @@ export async function getNotes(req: AuthRequest, res: Response) {
 		const [items, total] = await prisma.$transaction([
 			prisma.note.findMany({
 				where,
-				orderBy: [{ createdAt: "desc" }, { id: "desc" }],
+				orderBy,
 				skip: pagination.skip,
 				take: pagination.limit,
 			}),

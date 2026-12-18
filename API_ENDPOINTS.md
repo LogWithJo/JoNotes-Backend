@@ -192,7 +192,7 @@ Lists notes belonging to the authenticated user. With no pagination parameters, 
 
 - `category`: filter by category; `all` does not apply a category filter
 - `search`: case-insensitive substring search in title or content
-- `sort`: `oldest`, `az`, or `za`; defaults to newest first
+- `sort`: accepted for compatibility, but does not change the stable list order
 - `id`: return one of the authenticated user's notes by ID instead of a list
 - `page`: positive one-based page number; enables offset pagination
 - `limit`: positive page size up to `50`; enables offset pagination and defaults to `10` when only `page` is supplied
@@ -203,7 +203,7 @@ Example:
 GET /notes?category=work&search=meeting&sort=az
 ```
 
-An unpaginated list is ordered newest first by default. If either `page` or `limit` is supplied, the response is offset-paginated and ordered by `createdAt` descending, then `id` descending; `sort` does not change this paginated order.
+Lists are ordered with pinned notes first, then by `createdAt` descending and `id` descending. If either `page` or `limit` is supplied, the response is offset-paginated; `sort` does not change this stable order.
 
 **Unpaginated success response**
 
